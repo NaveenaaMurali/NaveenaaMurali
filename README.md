@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi there, I'm Naveenaa! 👋
 
-<!--
-**NaveenaaMurali/NaveenaaMurali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Crop Physiologist (Gold Medalist)** turning into an **Agricultural Data Analyst**.
+Currently working with the **District Monitoring Unit (Govt of Tamil Nadu)** to digitize governance.
 
-Here are some ideas to get you started:
+🌱 **I’m currently learning:**
+- SQL & R (Google Data Analytics Certificate)
+- GIS Mapping (NASA Remote Sensing)
+- Tableau for Dashboarding
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 **My Domain:**
+- Crop Physiology 
+- Rural Development Strategy
+
+📫 **Connect with me:**
+[LinkedIn](https://www.linkedin.com/in/naveenaa-murali-51175793/)
